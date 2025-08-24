@@ -1,0 +1,121 @@
+/* ===== General Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+}
+
+/* ===== Quiz Container ===== */
+.quiz-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+#timer {
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ===== Progress Bar ===== */
+.progress {
+  background: rgba(255,255,255,0.3);
+  height: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+#progressBar {
+  background: #00ff99;
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s;
+}
+
+/* ===== Question ===== */
+#question {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ===== Answers Buttons ===== */
+#answers button {
+  display: block;
+  background: #fff;
+  color: #333;
+  border: none;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+#answers button:hover {
+  background: #2575fc;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.correct {
+  background: #28a745 !important;
+  color: #fff !important;
+}
+
+.wrong {
+  background: #dc3545 !important;
+  color: #fff !important;
+}
+
+/* ===== Next & Restart Buttons ===== */
+#nextBtn, #restartBtn {
+  background: #ff9800;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+#nextBtn:hover, #restartBtn:hover {
+  background: #e65100;
+  transform: scale(1.05);
+}
+
+#restartBtn {
+  display: none;
+  background: #00c853;
+}
+
+#restartBtn:hover {
+  background: #007e33;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
